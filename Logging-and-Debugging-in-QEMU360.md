@@ -8,12 +8,14 @@ This page explains how to enable logging, trace memory and device accesses, and 
 
 To start QEMU360 with basic debugging:
 
+```bash
 qemu-system-ppc \
   -machine xbox360 \
   -m 512 \
   -drive file=nand.bin,format=raw \
   -d guest_errors \
   -D logs/qemu360.log
+```
 
 This enables error-level logging and writes all output to `logs/qemu360.log`.
 
