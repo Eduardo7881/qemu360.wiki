@@ -8,7 +8,7 @@
 - [[How to Compile]]
 
 ## Hardware
-- [[All Xbox 360 Models Motherboards]]
+- [[All Xbox 360 Models / Motherboards]]
 - [[Xbox 360 Hardware Internals]]
 
 ## Development
