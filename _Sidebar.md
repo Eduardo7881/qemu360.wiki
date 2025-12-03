@@ -1,14 +1,6 @@
 # QEMU360 Wiki
 
-## Overview
-- [[Home]]
-- [[What is qemu360?]]
-- [[How far i want to get with this?]]
-- [[What's the Xbox 360's Boot Order?]]
-- [[How it works?]]
-- [[Accuracy]]
-- [[Development Status]]
-- [[Contributing]]
+## Overview: [[Home]]
 
 ## Guides
 - [[(NECESSARY) Dumping the DVD Drive Key]]
